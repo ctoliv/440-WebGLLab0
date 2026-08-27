@@ -19,9 +19,14 @@ window.onload = function init()
     // First, initialize the  three points.
 
     points = new Float32Array([
-        -1, -1 ,
-        0,  1 ,
-        1, -1
+        -0.9, -0.5,
+        -0.5,  0.5 ,
+        -0.1, -0.5,
+
+         0.1, -0.5,
+         0.5, 0.5,
+         0.9, -0.5
+
     ]);
 
     //
@@ -54,5 +59,5 @@ window.onload = function init()
 function render() {
     console.log("Rendering");
     gl.clear( gl.COLOR_BUFFER_BIT );
-    gl.drawArrays( gl.TRIANGLES, 0, 3 );
+    gl.drawArrays( gl.TRIANGLES, 0, 6 );
 }
